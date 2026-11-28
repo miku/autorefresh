@@ -1,0 +1,9 @@
+{
+  "manifest_version": 3,
+  "name": "autorefresh",
+  "version": "0.1.0",
+  "description": "Reload a tab on a timer so its login session stays alive.",
+  "permissions": ["alarms", "storage", "idle", "activeTab"],
+  "background": { "service_worker": "background.js" },
+  "action": { "default_title": "autorefresh", "default_popup": "popup.html" }
+}
