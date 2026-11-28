@@ -22,6 +22,9 @@ that tab. Click the icon again and press **Stop** to end it.
 - Each tab has its own interval. Refreshing stops when the tab is closed.
 - A reload is skipped while the tab is in front of you and you have used the
   computer in the last 60 seconds, so it never throws away what you are typing.
+  The popup shows whether the last round reloaded the tab or skipped it.
+- To check that it works, set 0.5 minutes, switch to another tab, and come back
+  after a minute: the page has reloaded (scroll position reset, selection gone).
 - Refreshed tabs are exempt from Memory Saver, so Chrome won't unload them in
   the background.
 - After a Chrome restart, start the refresh again. Tab ids change on restart,
